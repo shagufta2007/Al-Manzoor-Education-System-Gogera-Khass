@@ -8,7 +8,7 @@ const galleryItems = [
   { id: 1, type: 'image', category: 'Events', url: '/AnnualSportsDayHighlights.jpg', title: 'Annual Day 2023' },
   // { id: 2, type: 'image', category: 'Sports', url: 'https://picsum.photos/seed/gal2/800/600', title: 'Cricket Tournament' },
   { id: 3, type: 'image', category: 'Campus', url: '/ScienceLabss.jpg', title: 'Science Lab' },
-  { id: 4, type: 'image', category: 'Activities', url: '/public/ArtClass.jpg', title: 'Art Class' },
+  { id: 4, type: 'image', category: 'Activities', url: '/ArtClass.jpg', title: 'Art Class' },
   { id: 5, type: 'image', category: 'Events', url: '/2.jpg', title: 'Prize Distribution' },
   { id: 6, type: 'image', category: 'Sports', url: '/SportsGrounds.jpg', title: 'Football Match' },
   { id: 7, type: 'image', category: 'Campus', url: '/ComputerLab.jpg', title: 'Computer Lab' },
