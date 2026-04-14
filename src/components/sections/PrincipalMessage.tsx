@@ -15,7 +15,7 @@ export default function PrincipalMessage() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-emerald-950/80 to-transparent lg:hidden"></div>
             <div className="absolute bottom-8 left-8 text-white lg:hidden">
-              <h3 className="text-2xl font-bold">Prof. Manzoor Ahmed</h3>
+              <h3 className="text-2xl font-bold">Prof. Waqar Hussain</h3>
               <p className="text-emerald-300 font-medium">Principal & Founder</p>
             </div>
           </div>
@@ -35,7 +35,7 @@ export default function PrincipalMessage() {
                 </p>
               </div>
               <div className="mt-12 hidden lg:block">
-                <h3 className="text-xl font-bold text-emerald-950">Prof. Manzoor Ahmed</h3>
+                <h3 className="text-xl font-bold text-emerald-950">Prof. Waqar Hussain</h3>
                 <p className="text-emerald-600 font-medium">Principal & Founder</p>
                 <div className="mt-4 w-24 h-1 bg-emerald-600 rounded-full"></div>
               </div>
